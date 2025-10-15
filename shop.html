@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RCware Eco Products - Shop Our Collection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">RCWare  Eco Products</div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#about">About</a></li>
+            </ul>
+            <div class="hamburger">☰</div>
+        </nav>
+    </header>
+
+    <section class="shop-hero">
+        <div class="shop-hero-content">
+            <h1>Browse Our RCware EcoBottles</h1>
+            <p>Select from our sustainable collection. Starting at ₹200 only/-</p>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div class="container">
+            <h2>Choose Your Bottle</h2>
+            <div class="product-grid">
+                <div class="product-card" data-size="500ml" data-price="200">
+                    <img src="bottle.jpg" alt="500ml Compact Reusable EcoBottle - Lightweight stainless steel for everyday use" class="product-image">
+                    <h3>500ml</h3>
+                    <p>Compact and lightweight.</p>
+                    <div class="color-options">
+                        <label><input type="radio" name="color-500ml" value="Green"> <span class="color-swatch green"></span> Green</label>
+                        <label><input type="radio" name="color-500ml" value="Blue"> <span class="color-swatch blue"></span> Blue</label>
+                        <label><input type="radio" name="color-500ml" value="Black"> <span class="color-swatch black"></span> Black</label>
+                    </div>
+                    <button class="select-btn" onclick="selectProduct(this)">Select</button>
+                </div>
+
+                <div class="product-card" data-size="750ml" data-price="400">
+                    <img src="greenbottle.jpg" alt="750ml Large Reusable EcoBottle - Insulated for workouts and travel" class="product-image">
+                    <h3>750ml</h3>
+                    <p>Ideal for workouts or travel.</p>
+                    <div class="color-options">
+                        <label><input type="radio" name="color-750ml" value="Green"> <span class="color-swatch green"></span> Green</label>
+                        <label><input type="radio" name="color-750ml" value="Blue"> <span class="color-swatch blue"></span> Blue</label>
+                        <label><input type="radio" name="color-750ml" value="Black"> <span class="color-swatch black"></span> Black</label>
+                    </div>
+                    <button class="select-btn" onclick="selectProduct(this)">Select</button>
+                </div>
+
+                <div class="product-card" data-size="1000ml" data-price="600">
+                    <img src="bluebottle.jpeg" alt="1000ml" class="product-image">
+                    <h3>1L </h3>
+                    <p>For all-day hydration.</p>
+                    <div class="color-options">
+                        <label><input type="radio" name="color-1000ml" value="Green"> <span class="color-swatch green"></span> Green</label>
+                        <label><input type="radio" name="color-1000ml" value="Blue"> <span class="color-swatch blue"></span> Blue</label>
+                        <label><input type="radio" name="color-1000ml" value="Black"> <span class="color-swatch black"></span> Black</label>
+                    </div>
+                    <button class="select-btn" onclick="selectProduct(this)">Select</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="order-summary">
+        <div class="container">
+            <h2>Your Order Summary</h2>
+            <div id="summary-content" class="summary-box">
+                <h1> Fill your Details </h1>
+            </div>
+            <form id="order-form">
+                <input type="text" id="order-name" placeholder="Your Name" required>
+                <input type="email" id="order-email" placeholder="Your Email" required>
+                <input type="hidden" id="selected-size" value="">
+                <input type="hidden" id="selected-color" value="">
+                <input type="hidden" id="base-price" value="0">
+                <label for="bottle-quantity">Quantity:</label>
+                <input type="number" id="bottle-quantity" min="1" value="1" required>
+                <p id="total-price" style="font-size: 1.2rem; font-weight: bold; color: #4CAF50; margin: 1rem 0;">Total: ₹0</p>
+                <button type="submit" class="cta-button">Submit Order</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 RCware Eco Products. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
